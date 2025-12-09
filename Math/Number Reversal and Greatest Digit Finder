@@ -1,0 +1,124 @@
+'''
+Problem: Number Analysis and Reconstruction
+Write a program that performs the following operations on a given number using only mathematical operations (no strings or lists):
+Requirements:
+
+Extract and Display Digits in Reverse Order
+
+Extract each digit of the number from right to left
+Display all digits in the order they are extracted (reverse of original)
+
+
+Find the Greatest Digit
+
+Determine which digit in the number is the largest
+Display this greatest digit
+
+
+Rebuild the Original Number
+
+Using only the reversed number you created, reconstruct the original number
+Display the rebuilt number to verify it matches the input
+
+
+
+Constraints:
+
+Use only mathematical operations (%, //, *, +)
+No string conversions, lists, or array operations allowed
+Handle negative numbers appropriately (work with absolute value)
+
+Example:
+Input: 47382
+Output:
+Digits in reverse order: 2 8 3 7 4
+Greatest digit: 8
+Rebuilt original number: 47382
+Input: -6291
+Output:
+Digits in reverse order: 1 9 2 6
+Greatest digit: 9
+Rebuilt original number: 6291
+
+Good luck! 🚀Awhats rpobelm statement for thsi 
+original_number = int(input("Enter a number:"))
+greatest_number = -1
+reversed_number = 0
+sign = 1
+number = original_number
+if number <0:
+    sign =-1
+    number = abs(number)while number >0:
+    last_digit = number%10
+    greatest_number = max(greatest_number,last_digit)
+    reversed_number = reversed_number *10 + last_digit
+    number = number //10print("Reversed Number->",sign*reversed_number)
+print("GREATEST NUMBER IN THE WORLD:", greatest_number)Show moreHere's a problem statement for your code:
+
+Problem: Number Reversal and Greatest Digit Finder
+Write a program that takes an integer as input and performs the following operations using only mathematical operations:
+Requirements:
+
+Reverse the Number
+
+Reverse the digits of the given number
+Preserve the sign (if negative, reversed number should also be negative)
+Display the reversed number
+
+
+Find the Greatest Digit
+
+Identify the largest digit present in the number
+Work with the absolute value when finding the greatest digit
+Display the greatest digit
+
+
+
+Constraints:
+
+Use only mathematical operations (%, //, *, +, abs(), max())
+No string conversions, lists, or array operations allowed
+Must handle both positive and negative numbers correctly
+
+Examples:
+Input: 47382
+Output:
+Reversed Number-> 28374
+GREATEST NUMBER IN THE WORLD: 8
+Input: -6291
+Output:
+Reversed Number-> -1926
+GREATEST NUMBER IN THE WORLD: 9
+Input: 1000
+Output:
+Reversed Number-> 1
+GREATEST NUMBER IN THE WORLD: 1
+
+Note: The reversed number maintains the original sign, while the greatest digit is always found from the absolute value (ignoring the negative sign).
+'''
+
+
+
+
+original_number = int(input("Enter a number:"))
+greatest_number = -1
+reversed_number = 0
+sign = 1
+
+number = original_number
+if number <0:
+    sign =-1
+    number = abs(number)
+    
+while number >0:
+    last_digit = number%10
+    greatest_number = max(greatest_number,last_digit)
+    reversed_number = reversed_number *10 + last_digit
+    number = number //10
+    
+
+print("Reversed Number->",sign*reversed_number)
+print("GREATEST NUMBER IN THE WORLD:", greatest_number)
+    
+# Time complexity: O(N)
+# Space complexity: O(1)
